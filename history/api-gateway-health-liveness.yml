@@ -1,7 +1,7 @@
 url: https://api.artisn.io/actuator/health
 status: down
 code: 403
-responseTime: 202
-lastUpdated: 2026-12-03T23:11:29.558Z
+responseTime: 94
+lastUpdated: 2026-12-04T23:08:03.556Z
 startTime: 2025-04-04T23:04:01.648Z
 generator: Upptime <https://github.com/upptime/upptime>
